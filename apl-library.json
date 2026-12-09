@@ -1,20 +1,20 @@
 {
-  "name": "mdla",
-  "package": "mdla",
-  "version": "1.0.0",
-  "title": "مكتبة mdla — مكتبة mdla للغة APL للغة APL",
-  "description": "مكتبة mdla للغة APL. كلمات عربية للغة APL تلف حزمة mdla.",
-  "entry": "mdla_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mdla"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mdla"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mdla"
+ "name": "mdla",
+ "package": "mdla",
+ "version": "1.0.0",
+ "title": "مكتبة mdla للغة APL",
+ "description": "مكتبة mdla للغة APL. كلمات عربية للغة APL تلف حزمة mdla.",
+ "entry": "mdla_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mdla"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mdla"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mdla"
 }
