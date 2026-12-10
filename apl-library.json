@@ -3,7 +3,7 @@
  "package": "mdla",
  "version": "1.0.0",
  "title": "مكتبة mdla للغة APL",
- "description": "مكتبة mdla للغة APL. كلمات عربية للغة APL تلف حزمة mdla.",
+ "description": "تعلّم القواميس متعددة المتغيّرات بأسماء عربية: مقاييس الدقة والاستدعاء.",
  "entry": "mdla_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
